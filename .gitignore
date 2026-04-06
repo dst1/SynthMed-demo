@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+
+# Data (downloaded/generated at runtime)
+data/raw/
+data/processed/
+data/generated/
+
+# Model outputs
+outputs/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Weights & Biases
+wandb/
+
+# Local uv config (machine-specific torch backend, etc.)
+uv.toml
+
+# IDE
+.vscode/
+
+# Secrets
+.env

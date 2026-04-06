@@ -1,0 +1,64 @@
+[project]
+name = "synthmed-example"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "lightning",
+    "diffusers==0.34.0",
+    "transformers",
+    "accelerate",
+    "peft",
+    "safetensors",
+    "timm",
+    "datasets",
+    "omegaconf",
+    "pandas==2.3.1",
+    "polars",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "plotnine",
+    "matplotlib",
+    "pyiqa",
+    "torchmetrics",
+    "tqdm",
+    "Pillow",
+    "opencv-python-headless",
+    "pytest",
+]
+
+[project.optional-dependencies]
+cpu   = ["torch==2.7.1", "torchvision", "torchaudio"]
+cu118 = ["torch==2.7.1", "torchvision", "torchaudio"]
+
+[tool.uv]
+  conflicts = [[{ extra = "cpu" }, { extra = "cu118" }]]
+  override-dependencies = ["pyiqa>=0.1.14", "transformers==4.53.2"]
+  [tool.uv.sources]
+    torch = [
+      { index = "pytorch-cpu", extra = "cpu" },
+      { index = "pytorch-cu118", extra = "cu118" },
+    ]
+    torchvision = [
+      { index = "pytorch-cpu", extra = "cpu" },
+      { index = "pytorch-cu118", extra = "cu118" },
+    ]
+    torchaudio = [
+      { index = "pytorch-cpu", extra = "cpu" },
+      { index = "pytorch-cu118", extra = "cu118" },
+    ]
+
+
+  [[tool.uv.index]]
+    name     = "pytorch-cpu"
+    url      = "https://download.pytorch.org/whl/cpu"
+    explicit = true
+
+  [[tool.uv.index]]
+    name     = "pytorch-cu118"
+    url      = "https://download.pytorch.org/whl/cu118"
+    explicit = true
+
+[tool.pytest.ini_options]
+  testpaths = ["tests/"]
+  pythonpath = ["."]

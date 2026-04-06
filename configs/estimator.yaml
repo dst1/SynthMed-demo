@@ -1,0 +1,31 @@
+data:
+  image_type: CXR
+  train_csv: data/processed/nihcc_cxr8/nihcc_cxr8_train.csv
+  val_csv: data/processed/nihcc_cxr8/nihcc_cxr8_val.csv
+  batch_size: 32
+  num_workers: 4
+  img_size: 512
+  augmentations:
+    enabled: true
+    rotation_degrees: 10.0
+    rotation_p: 0.7
+    horizontal_flip_p: 0.0
+    vertical_flip_p: 0.0
+    crop_size_factor: 0.82
+    center_crop_p: 0.7
+    brightness: 0.2
+    contrast: 0.15
+    saturation: 0.15
+    hue: 0.0
+    color_jitter_p: 0.1
+estimator:
+  timm_model: resnetv2_101x1_bit.goog_in21k
+  lr_base: 1e-4
+  lr_heads: 1e-4
+trainer:
+  max_steps: 1000
+  min_steps: 100
+  precision: 16-mixed
+  val_check_interval: 200
+  with_early_stopping: true
+  patience: 10

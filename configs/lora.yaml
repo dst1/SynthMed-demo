@@ -1,0 +1,30 @@
+name: cxr_example_lora
+output_path: outputs/lora
+seed: 42
+model:
+  pretrained_model_name: CompVis/stable-diffusion-v1-4
+  resolution: 512
+  rank: 64
+data:
+  data_csv: data/processed/nihcc_cxr8/nihcc_cxr8_train.csv
+  image_type: CXR
+  labels: ["age", "gender", "finding_labels"]
+  image_column: image
+  caption_column: text
+  dataloader_num_workers: 4
+trainer:
+  train_batch_size: 2
+  max_train_steps: 500
+  gradient_accumulation_steps: 4
+  learning_rate: 1.0e-04
+  lr_scheduler: constant
+  lr_warmup_steps: 0
+  max_grad_norm: 1.0
+  mixed_precision: fp16
+  logging_dir: logs
+  report_to: tensorboard
+  checkpointing_steps: 500
+  resume_from_checkpoint: latest
+  validation_prompt: "chest xray view=pa"
+  num_validation_images: 4
+  validation_steps: 500

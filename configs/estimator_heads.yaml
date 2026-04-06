@@ -1,0 +1,162 @@
+data:
+  image_type: CXR
+estimator:
+  heads_config:
+    age_norm:
+      name: age_norm
+      head_type: REG
+      orig_column_name: age
+      class_names: null
+      target_min: 0
+      target_max: 93
+      nan_value: -1
+    gender_cat:
+      name: gender_cat
+      head_type: CLS
+      orig_column_name: gender
+      class_names:
+        - female
+        - male
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_atelectasis:
+      name: label_atelectasis
+      head_type: CLS
+      orig_column_name: label_atelectasis
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_cardiomegaly:
+      name: label_cardiomegaly
+      head_type: CLS
+      orig_column_name: label_cardiomegaly
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_consolidation:
+      name: label_consolidation
+      head_type: CLS
+      orig_column_name: label_consolidation
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_edema:
+      name: label_edema
+      head_type: CLS
+      orig_column_name: label_edema
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_effusion:
+      name: label_effusion
+      head_type: CLS
+      orig_column_name: label_effusion
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_emphysema:
+      name: label_emphysema
+      head_type: CLS
+      orig_column_name: label_emphysema
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_fibrosis:
+      name: label_fibrosis
+      head_type: CLS
+      orig_column_name: label_fibrosis
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_hernia:
+      name: label_hernia
+      head_type: CLS
+      orig_column_name: label_hernia
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_infiltration:
+      name: label_infiltration
+      head_type: CLS
+      orig_column_name: label_infiltration
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_mass:
+      name: label_mass
+      head_type: CLS
+      orig_column_name: label_mass
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_nodule:
+      name: label_nodule
+      head_type: CLS
+      orig_column_name: label_nodule
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_pleural_thickening:
+      name: label_pleural_thickening
+      head_type: CLS
+      orig_column_name: label_pleural_thickening
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_pneumonia:
+      name: label_pneumonia
+      head_type: CLS
+      orig_column_name: label_pneumonia
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
+    label_pneumothorax:
+      name: label_pneumothorax
+      head_type: CLS
+      orig_column_name: label_pneumothorax
+      class_names:
+        - "0"
+        - "1"
+      target_min: null
+      target_max: null
+      nan_value: -1
