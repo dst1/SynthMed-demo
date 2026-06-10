@@ -3,7 +3,7 @@
 This standalone example reproduces the core results from the SynthMed paper using the publicly available NIH CXR8 chest X-ray dataset:
 
 - **Fig 2a–c**: Image fidelity (PSNR, SSIM, LPIPS) and biomarker preservation
-- **Fig 6b–c**: Privacy evaluation via cosine embedding re-identification across I2I strengths
+- **Fig 5b–c**: Privacy evaluation via cosine embedding re-identification across I2I strengths
 
 ---
 
